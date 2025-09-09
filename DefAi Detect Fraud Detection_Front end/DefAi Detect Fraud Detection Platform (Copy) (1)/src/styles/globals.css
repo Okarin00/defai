@@ -1,0 +1,1478 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 14px;
+  
+  /* Saudi Green Scale - Built from Official Flag Color #005430 */
+  --saudi-50:  #E6F4EC;   /* Lightest mint - backgrounds */
+  --saudi-100: #C2E5D3;   /* Soft sage - hover states */
+  --saudi-200: #8ACCAA;   /* Light jade - borders */
+  --saudi-300: #52B381;   /* Medium jade - inactive elements */
+  --saudi-400: #2A9659;   /* Deep jade - interactive elements */
+  --saudi-500: #005430;   /* OFFICIAL SAUDI FLAG GREEN - Primary */
+  --saudi-600: #004A2A;   /* Darker forest - hover on primary */
+  --saudi-700: #003D22;   /* Deep forest - pressed states */
+  --saudi-800: #00311B;   /* Midnight forest - sidebar background */
+  --saudi-900: #001F11;   /* Near black green - text on light */
+
+  /* Semantic Colors - Harmonized with Saudi Green */
+  
+  /* Error/High Priority - Muted Coral (Split-Complementary) */
+  --error-50:  #FEF2F0;   /* Barely-there blush */
+  --error-100: #FDDDD8;   /* Soft peach */
+  --error-200: #F5A398;   /* Muted salmon */
+  --error-300: #E17F6B;   /* Dusty coral */
+  --error-400: #CC5B47;   /* Terra cotta */
+  --error-500: #B54330;   /* Burnt sienna - PRIMARY ERROR */
+  --error-600: #9A3829;   /* Rust */
+  --error-700: #7F2D21;   /* Mahogany */
+
+  /* Warning - Warm Amber (Analogous-Complementary Bridge) */
+  --warning-50:  #FFFBF0;   /* Cream */
+  --warning-100: #FFF4D9;   /* Vanilla */
+  --warning-200: #FFE4A3;   /* Soft gold */
+  --warning-300: #FFD06B;   /* Amber */
+  --warning-400: #FFBA33;   /* Marigold */
+  --warning-500: #F5A000;   /* Deep amber - PRIMARY WARNING */
+  --warning-600: #D98700;   /* Bronze */
+  --warning-700: #B56F00;   /* Burnt orange */
+
+  /* Information - Teal (Analogous Harmony) */
+  --info-50:  #E6F7F7;   /* Ice blue */
+  --info-100: #C2EDED;   /* Pale cyan */
+  --info-200: #8ADCDC;   /* Light teal */
+  --info-300: #52C9C9;   /* Medium teal */
+  --info-400: #26B3B3;   /* Ocean teal */
+  --info-500: #009999;   /* Deep teal - PRIMARY INFO */
+  --info-600: #007F7F;   /* Dark teal */
+  --info-700: #006666;   /* Midnight teal */
+
+  /* Success - Uses Saudi Green Scale */
+  --success-light: var(--saudi-100);
+  --success-main:  var(--saudi-500);
+  --success-dark:  var(--saudi-700);
+
+  /* Sophisticated Warm Grays - 4% green saturation - REPLACES FLAT GRAYS */
+  --gray-50:  #FAFBFA;   /* Off white - REPLACES #F5F5F5 */
+  --gray-100: #F4F6F5;   /* Light pearl */
+  --gray-200: #E7EBE9;   /* Soft gray */
+  --gray-300: #D3DAD6;   /* Light gray */
+  --gray-400: #A8B3AD;   /* Medium gray */
+  --gray-500: #7D8B84;   /* Balanced gray */
+  --gray-600: #5C6A62;   /* Dark gray */
+  --gray-700: #434E47;   /* Charcoal */
+  --gray-800: #2C342F;   /* Near black */
+  --gray-900: #1A1F1C;   /* Rich black */
+
+  /* Special States */
+  --focus-ring:    rgba(0, 84, 48, 0.5);      /* Saudi-500 at 50% */
+  --shadow-color:  rgba(0, 84, 48, 0.06);     /* Saudi green shadow */
+
+  /* DefAi Detect Mapped Colors */
+  --background: linear-gradient(135deg, var(--gray-50) 0%, var(--saudi-50) 100%);
+  --foreground: var(--gray-800);
+  --card: #ffffff;
+  --card-foreground: var(--gray-800);
+  --popover: #ffffff;
+  --popover-foreground: var(--gray-800);
+  --primary: var(--saudi-500);
+  --primary-foreground: #ffffff;
+  --secondary: var(--saudi-300);
+  --secondary-foreground: var(--saudi-800);
+  --muted: var(--gray-100);
+  --muted-foreground: var(--gray-600);
+  --accent: var(--saudi-400);
+  --accent-foreground: #ffffff;
+  --destructive: var(--error-500);
+  --destructive-foreground: #ffffff;
+  --warning: var(--warning-500);
+  --warning-foreground: #ffffff;
+  --success: var(--success-main);
+  --success-foreground: #ffffff;
+  --info: var(--info-500);
+  --info-foreground: #ffffff;
+  --border: var(--gray-200);
+  --input: transparent;
+  --input-background: #ffffff;
+  --switch-background: var(--gray-300);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: var(--focus-ring);
+  --chart-1: var(--saudi-500);
+  --chart-2: var(--info-500);
+  --chart-3: var(--warning-400);
+  --chart-4: var(--error-400);
+  --chart-5: var(--saudi-300);
+  --radius: 0.625rem;
+  --sidebar: var(--saudi-800);
+  --sidebar-foreground: var(--saudi-100);
+  --sidebar-primary: var(--saudi-500);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: var(--saudi-700);
+  --sidebar-accent-foreground: var(--saudi-100);
+  --sidebar-border: var(--saudi-700);
+  --sidebar-ring: var(--saudi-400);
+}
+
+.dark {
+  --background: var(--saudi-900);
+  --foreground: var(--gray-50);
+  --card: var(--gray-800);
+  --card-foreground: var(--gray-50);
+  --popover: var(--gray-800);
+  --popover-foreground: var(--gray-50);
+  --primary: var(--saudi-400);
+  --primary-foreground: var(--saudi-900);
+  --secondary: var(--saudi-600);
+  --secondary-foreground: var(--gray-50);
+  --muted: var(--gray-700);
+  --muted-foreground: var(--gray-400);
+  --accent: var(--saudi-400);
+  --accent-foreground: var(--saudi-900);
+  --destructive: var(--error-500);
+  --destructive-foreground: #ffffff;
+  --warning: var(--warning-500);
+  --warning-foreground: var(--gray-900);
+  --success: var(--saudi-400);
+  --success-foreground: var(--saudi-900);
+  --info: var(--info-500);
+  --info-foreground: #ffffff;
+  --border: var(--gray-700);
+  --input: var(--gray-700);
+  --ring: var(--focus-ring);
+  --chart-1: var(--saudi-400);
+  --chart-2: var(--info-500);
+  --chart-3: var(--warning-400);
+  --chart-4: var(--error-400);
+  --chart-5: var(--saudi-200);
+  --sidebar: var(--saudi-800);
+  --sidebar-foreground: var(--saudi-100);
+  --sidebar-primary: var(--saudi-400);
+  --sidebar-primary-foreground: var(--saudi-900);
+  --sidebar-accent: var(--gray-600);
+  --sidebar-accent-foreground: var(--gray-50);
+  --sidebar-border: var(--gray-700);
+  --sidebar-ring: var(--saudi-400);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Saudi Color Scale Utilities */
+  --color-saudi-50: var(--saudi-50);
+  --color-saudi-100: var(--saudi-100);
+  --color-saudi-200: var(--saudi-200);
+  --color-saudi-300: var(--saudi-300);
+  --color-saudi-400: var(--saudi-400);
+  --color-saudi-500: var(--saudi-500);
+  --color-saudi-600: var(--saudi-600);
+  --color-saudi-700: var(--saudi-700);
+  --color-saudi-800: var(--saudi-800);
+  --color-saudi-900: var(--saudi-900);
+
+  /* Updated Gray Scale */
+  --color-gray-50: var(--gray-50);
+  --color-gray-100: var(--gray-100);
+  --color-gray-200: var(--gray-200);
+  --color-gray-300: var(--gray-300);
+  --color-gray-400: var(--gray-400);
+  --color-gray-500: var(--gray-500);
+  --color-gray-600: var(--gray-600);
+  --color-gray-700: var(--gray-700);
+  --color-gray-800: var(--gray-800);
+  --color-gray-900: var(--gray-900);
+
+  /* Harmonized Semantic Colors */
+  --color-error-50: var(--error-50);
+  --color-error-100: var(--error-100);
+  --color-error-200: var(--error-200);
+  --color-error-300: var(--error-300);
+  --color-error-400: var(--error-400);
+  --color-error-500: var(--error-500);
+  --color-error-600: var(--error-600);
+  --color-error-700: var(--error-700);
+
+  --color-warning-50: var(--warning-50);
+  --color-warning-100: var(--warning-100);
+  --color-warning-200: var(--warning-200);
+  --color-warning-300: var(--warning-300);
+  --color-warning-400: var(--warning-400);
+  --color-warning-500: var(--warning-500);
+  --color-warning-600: var(--warning-600);
+  --color-warning-700: var(--warning-700);
+
+  --color-info-50: var(--info-50);
+  --color-info-100: var(--info-100);
+  --color-info-200: var(--info-200);
+  --color-info-300: var(--info-300);
+  --color-info-400: var(--info-400);
+  --color-info-500: var(--info-500);
+  --color-info-600: var(--info-600);
+  --color-info-700: var(--info-700);
+
+  --color-success-light: var(--success-light);
+  --color-success-main: var(--success-main);
+  --color-success-dark: var(--success-dark);
+
+  --color-focus-ring: var(--focus-ring);
+  --color-shadow: var(--shadow-color);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'SF Pro Display', 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+}
+
+/* COMPREHENSIVE RTL SUPPORT - CRITICAL FIXES */
+
+/* Root HTML Direction Control */
+html[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+/* Enhanced RTL Support with Proper Direction */
+.rtl {
+  direction: rtl;
+}
+
+/* 1. NAVIGATION & SIDEBAR - Complete RTL Implementation */
+html[dir="rtl"] .sidebar {
+  /* Move sidebar to right side */
+  left: auto;
+  right: 0;
+  border-left: 1px solid var(--saudi-600);
+  border-right: none;
+}
+
+html[dir="rtl"] .sidebar-item {
+  /* Flip item layout */
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+html[dir="rtl"] .sidebar-item-icon {
+  /* Icon moves to right */
+  margin-left: 12px;
+  margin-right: 0;
+}
+
+html[dir="rtl"] .sidebar-badge {
+  /* Badge moves to left */
+  margin-left: 0;
+  margin-right: auto;
+}
+
+html[dir="rtl"] .main-content {
+  /* Adjust content margin */
+  margin-left: 0;
+  margin-right: 288px; /* sidebar width */
+}
+
+html[dir="rtl"] .main-content.sidebar-collapsed {
+  margin-left: 0;
+  margin-right: 80px;
+}
+
+html[dir="rtl"] .sidebar-item:hover {
+  border-left: none;
+  border-right: 3px solid var(--saudi-400);
+  transform: translateX(-2px);
+}
+
+html[dir="rtl"] .sidebar-item.active {
+  border-left: none;
+  border-right: 3px solid var(--saudi-300);
+}
+
+/* 2. TABLES - Complete RTL Transformation - CRITICAL FIX */
+html[dir="rtl"] table {
+  direction: rtl;
+}
+
+html[dir="rtl"] thead th {
+  text-align: right;
+  /* First column becomes last visually */
+}
+
+html[dir="rtl"] tbody td {
+  text-align: right;
+}
+
+/* Table column order reversal */
+html[dir="rtl"] .data-table {
+  /* Columns flip order */
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .table-actions {
+  /* Actions stay on opposite end */
+  text-align: left;
+  direction: ltr; /* Keep icons in original direction */
+}
+
+/* Table Headers - Proper RTL Alignment */
+html[dir="rtl"] .table-header-cell {
+  text-align: right;
+  justify-content: flex-end;
+}
+
+html[dir="rtl"] .table-data-cell {
+  text-align: right;
+  justify-content: flex-end;
+}
+
+/* Table Row Structure for RTL */
+html[dir="rtl"] tr {
+  direction: rtl;
+}
+
+html[dir="rtl"] tr > *:first-child {
+  /* First cell in DOM becomes last visually */
+  order: 999;
+}
+
+html[dir="rtl"] tr > *:last-child {
+  /* Last cell in DOM becomes first visually */
+  order: 1;
+}
+
+/* 3. FORMS - Complete RTL Layout */
+html[dir="rtl"] .form-group {
+  direction: rtl;
+}
+
+html[dir="rtl"] .form-label {
+  text-align: right;
+  float: right;
+}
+
+html[dir="rtl"] .form-input {
+  text-align: right;
+  padding-right: 12px;
+  padding-left: 40px; /* Space for icons */
+}
+
+html[dir="rtl"] .input-icon {
+  left: auto;
+  right: 12px;
+}
+
+html[dir="rtl"] .form-help-text {
+  text-align: right;
+  display: block;
+  margin-right: 0;
+}
+
+/* 4. CARDS & CONTAINERS */
+html[dir="rtl"] .card {
+  direction: rtl;
+}
+
+html[dir="rtl"] .card-header {
+  text-align: right;
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .card-actions {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+html[dir="rtl"] .kpi-card {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+html[dir="rtl"] .kpi-icon {
+  margin-left: 16px;
+  margin-right: 0;
+}
+
+html[dir="rtl"] .kpi-card::before {
+  left: auto;
+  right: 0;
+}
+
+html[dir="rtl"] .kpi-change {
+  flex-direction: row-reverse;
+}
+
+/* 5. BUTTONS & CONTROLS */
+html[dir="rtl"] .button-group {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .button-with-icon {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .button-icon {
+  margin-left: 8px;
+  margin-right: 0;
+}
+
+html[dir="rtl"] .dropdown-menu {
+  right: auto;
+  left: 0;
+  text-align: right;
+}
+
+/* 6. FOOTER - CRITICAL FIX */
+html[dir="rtl"] .footer {
+  direction: rtl;
+  text-align: center;
+}
+
+html[dir="rtl"] .footer-content {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .footer-attribution {
+  /* Arabic text for footer */
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+/* 7. MODALS & OVERLAYS */
+html[dir="rtl"] .modal-header {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .modal-close {
+  left: 16px;
+  right: auto;
+}
+
+html[dir="rtl"] .modal-body {
+  text-align: right;
+}
+
+html[dir="rtl"] .modal-footer {
+  flex-direction: row-reverse;
+  justify-content: flex-start;
+}
+
+/* Settings Page Specific RTL */
+html[dir="rtl"] .settings-container {
+  direction: rtl;
+}
+
+html[dir="rtl"] .settings-nav {
+  border-right: 1px solid var(--gray-200);
+  border-left: none;
+  margin-right: 0;
+  margin-left: 24px;
+}
+
+html[dir="rtl"] .settings-nav-item {
+  text-align: right;
+  padding-right: 16px;
+  padding-left: 24px;
+  border-right: 3px solid transparent;
+  border-left: none;
+}
+
+html[dir="rtl"] .settings-nav-item.active {
+  border-right-color: var(--saudi-500);
+}
+
+html[dir="rtl"] .settings-content {
+  padding-right: 0;
+  padding-left: 40px;
+}
+
+html[dir="rtl"] .toggle-switch {
+  float: left;
+}
+
+html[dir="rtl"] .settings-row {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .setting-row {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .toggle-switch::after {
+  left: auto;
+  right: 2px;
+}
+
+html[dir="rtl"] .toggle-switch.active::after {
+  transform: translateX(-24px);
+}
+
+/* Alert Management Page - Arabic Fixes */
+html[dir="rtl"] .alert-filters {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .filter-dropdown {
+  margin-left: 16px;
+  margin-right: 0;
+}
+
+html[dir="rtl"] .alert-table th:first-child {
+  text-align: left; /* Keep checkbox left */
+}
+
+html[dir="rtl"] .alert-table th:last-child {
+  text-align: right; /* Move actions to start */
+}
+
+html[dir="rtl"] .alert-priority-badge {
+  margin-left: 8px;
+  margin-right: 0;
+}
+
+/* Behavioral Profile - Arabic Layout */
+html[dir="rtl"] .profile-header {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .profile-stats {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .profile-stat-item {
+  text-align: center;
+  border-left: 1px solid var(--gray-200);
+  border-right: none;
+}
+
+html[dir="rtl"] .profile-stat-item:first-child {
+  border-left: none;
+}
+
+html[dir="rtl"] .anomaly-card {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .anomaly-icon {
+  margin-left: 16px;
+  margin-right: 0;
+}
+
+/* AML Screening - Complete Arabic */
+html[dir="rtl"] .screening-results {
+  direction: rtl;
+}
+
+html[dir="rtl"] .match-percentage {
+  float: left;
+  margin-left: 0;
+  margin-right: 16px;
+}
+
+html[dir="rtl"] .screening-card {
+  text-align: right;
+}
+
+html[dir="rtl"] .source-list {
+  padding-right: 20px;
+  padding-left: 0;
+}
+
+html[dir="rtl"] .decision-buttons {
+  flex-direction: row-reverse;
+  justify-content: flex-start;
+}
+
+/* Dashboard Grid RTL */
+html[dir="rtl"] .dashboard-grid {
+  direction: rtl;
+}
+
+html[dir="rtl"] .chart-container {
+  direction: ltr; /* Charts stay LTR for data consistency */
+}
+
+html[dir="rtl"] .chart-labels {
+  text-align: right;
+}
+
+/* Arabic Typography Support */
+.arabic-text {
+  font-family: 'IBM Plex Sans Arabic', 'SF Pro Display Arabic', 'Tahoma', sans-serif;
+  line-height: 1.8; /* Arabic needs more line height */
+  letter-spacing: 0.02em;
+}
+
+.number-display {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* Saudi Currency Formatting */
+.sar-currency {
+  direction: ltr;
+  unicode-bidi: embed;
+}
+
+/* Base Typography with Saudi Cultural Sensitivity */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      color: var(--gray-800);
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      color: var(--gray-800);
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      color: var(--gray-800);
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      color: var(--gray-800);
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+      color: var(--gray-700);
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      color: var(--gray-800);
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+      color: var(--gray-800);
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
+
+/* CRITICAL FIX: Enhanced Dashboard Header */
+.dashboard-header {
+  background: linear-gradient(90deg, var(--saudi-700) 0%, var(--saudi-600) 100%);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.dashboard-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C2E5D3' fill-opacity='0.08'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+.welcome-message {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.header-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  font-size: 13px;
+  font-weight: 500;
+  backdrop-filter: blur(4px);
+}
+
+/* CRITICAL FIX: Enhanced KPI Cards Grid with Proper Spacing */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.kpi-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  border: 1px solid var(--gray-200);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.kpi-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: var(--saudi-500);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.kpi-card:hover::before {
+  opacity: 1;
+}
+
+.kpi-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin: 12px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.kpi-label {
+  font-size: 13px;
+  color: var(--gray-600);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.kpi-change {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  margin-top: 8px;
+  font-weight: 500;
+}
+
+.kpi-change.positive {
+  color: var(--saudi-600);
+}
+
+.kpi-change.negative {
+  color: var(--error-500);
+}
+
+/* CRITICAL FIX: Scenario List Enhancement */
+.scenario-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.scenario-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid var(--gray-200);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scenario-card:hover {
+  border-color: var(--saudi-400);
+  box-shadow: 0 4px 12px rgba(0, 84, 48, 0.08);
+  transform: translateY(-2px);
+}
+
+.scenario-card.active {
+  background: var(--saudi-100);
+  border-color: var(--saudi-400);
+  box-shadow: 0 0 20px rgba(0, 84, 48, 0.1);
+}
+
+.scenario-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.scenario-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--saudi-800);
+}
+
+.scenario-description {
+  font-size: 14px;
+  color: var(--gray-600);
+}
+
+.scenario-metrics {
+  display: flex;
+  gap: 24px;
+  margin-top: 12px;
+}
+
+.scenario-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.metric-label {
+  font-size: 12px;
+  color: var(--gray-500);
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.metric-value {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--saudi-700);
+}
+
+/* RTL adjustments for scenarios */
+html[dir="rtl"] .scenario-card {
+  grid-template-columns: auto 1fr;
+}
+
+html[dir="rtl"] .scenario-metrics {
+  flex-direction: row-reverse;
+}
+
+/* CRITICAL FIX: Settings Page Toggle Alignment */
+.settings-section {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  border: 1px solid var(--gray-200);
+  box-shadow: 0 1px 3px var(--shadow-color);
+}
+
+.setting-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.setting-row:last-child {
+  border-bottom: none;
+}
+
+.setting-info {
+  flex: 1;
+}
+
+.setting-label {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--saudi-800);
+  margin-bottom: 4px;
+}
+
+.setting-description {
+  font-size: 13px;
+  color: var(--gray-600);
+}
+
+/* Toggle switch */
+.toggle-switch {
+  position: relative;
+  width: 48px;
+  height: 24px;
+  background: var(--gray-300);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.toggle-switch.active {
+  background: var(--saudi-500);
+}
+
+.toggle-switch::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.toggle-switch.active::after {
+  transform: translateX(24px);
+}
+
+/* CRITICAL FIX: Full Height Sidebar Implementation */
+.sidebar {
+  background: linear-gradient(180deg, var(--saudi-800) 0%, var(--saudi-700) 100%);
+  border-color: var(--saudi-700);
+  position: fixed;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  z-index: 1000;
+  scrollbar-width: thin;
+  scrollbar-color: var(--saudi-600) var(--saudi-800);
+}
+
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: var(--saudi-800);
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: var(--saudi-600);
+  border-radius: 3px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+  background: var(--saudi-500);
+}
+
+.sidebar::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C2E5D3' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  pointer-events: none;
+  opacity: 1;
+}
+
+.sidebar-logo-area {
+  background: var(--saudi-900);
+  border-bottom: 1px solid var(--saudi-700);
+  position: relative;
+  z-index: 1;
+}
+
+.sidebar-section-header {
+  color: var(--saudi-300);
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  position: relative;
+  z-index: 1;
+}
+
+.sidebar-item {
+  color: var(--saudi-100);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  z-index: 1;
+}
+
+.sidebar-item:hover {
+  background: rgba(194, 229, 211, 0.08); /* saudi-100 at 8% */
+  border-left: 3px solid var(--saudi-400);
+  transform: translateX(2px);
+}
+
+.sidebar-item.active {
+  background: var(--saudi-600);
+  color: white;
+  border-left: 3px solid var(--saudi-300);
+  box-shadow: 0 2px 8px rgba(0, 84, 48, 0.3);
+}
+
+/* Saudi Badge Colors */
+.sidebar-badge,
+.alert-badge {
+  background: var(--error-500);
+  color: white;
+  font-weight: 600;
+  font-size: 11px;
+  border-radius: 999px;
+  animation: saudi-pulse 2s infinite;
+}
+
+@keyframes saudi-pulse {
+  0%, 100% { 
+    transform: scale(1);
+    background: var(--error-500);
+  }
+  50% { 
+    transform: scale(1.05);
+    background: var(--error-400);
+  }
+}
+
+/* Header with Cultural Elements */
+.header {
+  background: white;
+  border-bottom: 2px solid var(--saudi-500);
+  position: relative;
+}
+
+.header-location {
+  display: flex;
+  align-items: center;
+  color: var(--gray-600);
+  font-size: 13px;
+  gap: 4px;
+}
+
+.header-location::before {
+  content: "📍";
+}
+
+/* Cards with Saudi Aesthetic */
+.scenario-card,
+.dashboard-card {
+  background: white;
+  border: 1px solid var(--gray-200);
+  box-shadow: 0 1px 3px var(--shadow-color);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: var(--radius);
+}
+
+.scenario-card:hover,
+.dashboard-card:hover {
+  background: var(--saudi-50);
+  box-shadow: 0 4px 12px var(--shadow-color);
+  transform: translateY(-2px);
+  border-color: var(--saudi-200);
+}
+
+/* Priority Badges - Saudi Harmonized */
+.priority-high {
+  background: var(--error-100);
+  color: var(--error-700);
+  border: 1px solid var(--error-200);
+}
+
+.priority-medium {
+  background: var(--warning-100);
+  color: var(--warning-700);
+  border: 1px solid var(--warning-200);
+}
+
+.priority-low {
+  background: var(--success-light);
+  color: var(--success-dark);
+  border: 1px solid var(--saudi-200);
+}
+
+/* Status Badges with Saudi Colors */
+.status-badge-active {
+  background: var(--success-light);
+  color: var(--success-dark);
+  border: 1px solid var(--saudi-200);
+}
+
+.status-badge-draft {
+  background: var(--warning-100);
+  color: var(--warning-700);
+  border: 1px solid var(--warning-200);
+}
+
+.status-badge-inactive {
+  background: var(--gray-100);
+  color: var(--gray-600);
+  border: 1px solid var(--gray-300);
+}
+
+/* Toggle States */
+.toggle-active {
+  background: var(--saudi-500);
+}
+
+.toggle-inactive {
+  background: var(--gray-300);
+}
+
+/* Saudi-Inspired Buttons */
+.btn-primary {
+  background: var(--saudi-500);
+  color: white;
+  border: 1px solid var(--saudi-500);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-primary:hover {
+  background: var(--saudi-600);
+  border-color: var(--saudi-600);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 84, 48, 0.2);
+}
+
+.btn-primary:active {
+  background: var(--saudi-700);
+  border-color: var(--saudi-700);
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background: white;
+  color: var(--saudi-600);
+  border: 1px solid var(--saudi-400);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-secondary:hover {
+  background: var(--saudi-50);
+  border-color: var(--saudi-500);
+  color: var(--saudi-700);
+}
+
+/* Form Elements with Saudi Styling */
+.input-field {
+  background: white;
+  border: 1px solid var(--gray-300);
+  color: var(--gray-800);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.input-field:focus {
+  border-color: var(--saudi-500);
+  outline: 3px solid var(--focus-ring);
+  background: var(--saudi-50);
+}
+
+.select-dropdown {
+  background: var(--gray-50);
+  border: 1px solid var(--gray-300);
+}
+
+/* Accuracy Indicators */
+.accuracy-high {
+  color: var(--saudi-600);
+  background: var(--saudi-50);
+  border: 1px solid var(--saudi-200);
+}
+
+.accuracy-medium {
+  color: var(--warning-700);
+  background: var(--warning-100);
+  border: 1px solid var(--warning-200);
+}
+
+.accuracy-low {
+  color: var(--error-700);
+  background: var(--error-100);
+  border: 1px solid var(--error-200);
+}
+
+/* Typography with Saudi Context */
+.text-primary {
+  color: var(--gray-800);
+}
+
+.text-secondary {
+  color: var(--gray-600);
+}
+
+.text-tertiary {
+  color: var(--gray-500);
+}
+
+.text-link {
+  color: var(--saudi-600);
+  transition: color 0.3s ease;
+}
+
+.text-link:hover {
+  color: var(--saudi-700);
+}
+
+/* Risk Score Gradients - Saudi Harmonized */
+.risk-score-high {
+  background: linear-gradient(135deg, var(--error-500) 0%, var(--warning-500) 100%);
+  color: white;
+}
+
+.risk-score-medium {
+  background: linear-gradient(135deg, var(--warning-500) 0%, var(--saudi-400) 100%);
+  color: white;
+}
+
+.risk-score-low {
+  background: linear-gradient(135deg, var(--saudi-400) 0%, var(--info-500) 100%);
+  color: white;
+}
+
+/* Enhanced Shadows with Saudi Green */
+.card-shadow {
+  box-shadow: 0 1px 3px var(--shadow-color);
+}
+
+.card-shadow-hover {
+  box-shadow: 0 4px 6px var(--shadow-color);
+}
+
+.card-shadow-active {
+  box-shadow: 0 8px 25px var(--shadow-color);
+}
+
+/* Saudi Glow Effect */
+.saudi-glow {
+  box-shadow: 0 0 20px rgba(0, 84, 48, 0.2);
+}
+
+/* Focus Ring for Accessibility */
+.focus-ring {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Data Visualization with Saudi Colors */
+.chart-color-1 { color: var(--saudi-500); }
+.chart-color-2 { color: var(--info-500); }
+.chart-color-3 { color: var(--warning-400); }
+.chart-color-4 { color: var(--error-400); }
+.chart-color-5 { color: var(--saudi-300); }
+
+/* Saudi Cultural Footer */
+.footer {
+  background: var(--gray-50);
+  border-top: 1px solid var(--saudi-100);
+  text-align: center;
+  padding: 24px;
+}
+
+.footer-attribution {
+  color: var(--gray-600);
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.footer-attribution .heart {
+  color: var(--saudi-500);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+/* SAMA Compliance Badge */
+.sama-compliance-badge {
+  background: linear-gradient(135deg, var(--saudi-500), var(--saudi-600));
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 8px rgba(0, 84, 48, 0.3);
+}
+
+/* Islamic Geometric Pattern Overlay */
+.islamic-pattern-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23005430' fill-opacity='0.02'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  opacity: 1;
+  pointer-events: none;
+}
+
+/* Hover and Transition Utilities */
+.smooth-transition {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+/* Saudi-Inspired Loading Animation */
+@keyframes saudi-loading {
+  0% { 
+    transform: rotate(0deg);
+    border-color: var(--saudi-400) transparent transparent transparent;
+  }
+  25% { 
+    border-color: var(--saudi-500) var(--saudi-400) transparent transparent;
+  }
+  50% { 
+    border-color: var(--saudi-600) var(--saudi-500) var(--saudi-400) transparent;
+  }
+  75% { 
+    border-color: var(--saudi-700) var(--saudi-600) var(--saudi-500) var(--saudi-400);
+  }
+  100% { 
+    transform: rotate(360deg);
+    border-color: var(--saudi-400) transparent transparent transparent;
+  }
+}
+
+.saudi-loader {
+  border: 3px solid transparent;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  animation: saudi-loading 1.5s linear infinite;
+}
+
+/* CRITICAL FIX: Main Content Area Background Enhancement */
+.main-content-area {
+  background: linear-gradient(135deg, var(--gray-50) 0%, var(--saudi-50) 100%);
+  position: relative;
+  min-height: 100vh;
+}
+
+.main-content-area::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("data:image/svg+xml,%3Csvg width='400' height='400' viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23005430' fill-opacity='0.015'%3E%3Cpath d='M200 200c55.2 0 100-44.8 100-100s-44.8-100-100-100-100 44.8-100 100 44.8 100 100 100zm0-180c44.2 0 80 35.8 80 80s-35.8 80-80 80-80-35.8-80-80 35.8-80 80-80z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  background-size: 400px 400px;
+  opacity: 1;
+  pointer-events: none;
+}
+
+/* Subtle noise texture for depth */
+.main-content-area::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(circle at 1px 1px, rgba(0,84,48,0.008) 1px, transparent 0);
+  background-size: 20px 20px;
+  opacity: 1;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+/* RTL Utility Classes for Quick Application */
+.ar-rtl { 
+  direction: rtl; 
+}
+
+.ar-text-right { 
+  text-align: right; 
+}
+
+.ar-flex-reverse { 
+  flex-direction: row-reverse; 
+}
+
+.ar-margin-flip { 
+  margin-left: 0; 
+  margin-right: var(--spacing); 
+}
+
+.ar-padding-flip { 
+  padding-left: 0; 
+  padding-right: var(--spacing); 
+}
+
+/* Arabic Number Formatting Support */
+.arabic-numerals {
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1;
+  unicode-bidi: embed;
+}
+
+/* Table Structure for Perfect RTL Support */
+.rtl-table {
+  direction: rtl;
+}
+
+.rtl-table th,
+.rtl-table td {
+  text-align: right;
+}
+
+.rtl-table .table-actions {
+  direction: ltr;
+  text-align: left;
+}
